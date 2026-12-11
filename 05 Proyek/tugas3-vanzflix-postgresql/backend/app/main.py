@@ -28,7 +28,7 @@ class KategoriOut(BaseModel):
 
 
 class ItemIn(BaseModel):
-    judul: str = Field(..., min_length=3, max_length=200)
+    judul: str = Field(..., min_length=2, max_length=200)
     kategori: str = Field(..., min_length=2, max_length=50)
     sutradara: str | None = None
     tahunRilis: int | None = Field(default=None, ge=1888, le=2100)
@@ -137,3 +137,4 @@ def delete_item(item_id: int, db: DB):
     db.delete(item)
     db.commit()
     return
+

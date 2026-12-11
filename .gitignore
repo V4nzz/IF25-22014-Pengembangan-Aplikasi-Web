@@ -4,5 +4,8 @@ solusi/
 RPS_MK_IF25-22014.pdf
 .DS_Store
 .env
+.venv/
+venv/
+node_modules/
 __pycache__/
 *.pyc

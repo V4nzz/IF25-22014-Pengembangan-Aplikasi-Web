@@ -16,7 +16,7 @@ class Kategori(Base):
 class Item(Base):
     __tablename__ = "item"
     __table_args__ = (
-        CheckConstraint("char_length(trim(judul)) >= 3", name="ck_item_judul_min_len"),
+        CheckConstraint("char_length(trim(judul)) >= 2", name="ck_item_judul_min_len"),
         CheckConstraint("tahun_rilis BETWEEN 1888 AND 2100", name="ck_item_tahun_range"),
         CheckConstraint("rating BETWEEN 0.0 AND 10.0", name="ck_item_rating_range"),
     )
@@ -31,3 +31,4 @@ class Item(Base):
     rating: Mapped[float | None] = mapped_column(Numeric(3, 1), nullable=True)
 
     kategori_rel: Mapped[Kategori] = relationship("Kategori", back_populates="items")
+

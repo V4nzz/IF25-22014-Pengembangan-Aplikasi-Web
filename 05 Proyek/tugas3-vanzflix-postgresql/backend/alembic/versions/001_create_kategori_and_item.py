@@ -33,7 +33,7 @@ def upgrade() -> None:
         sa.Column("sutradara", sa.Text(), nullable=True),
         sa.Column("tahun_rilis", sa.Integer(), nullable=True),
         sa.Column("rating", sa.Numeric(precision=3, scale=1), nullable=True),
-        sa.CheckConstraint("char_length(trim(judul)) >= 3", name="ck_item_judul_min_len"),
+        sa.CheckConstraint("char_length(trim(judul)) >= 2", name="ck_item_judul_min_len"),
         sa.CheckConstraint("tahun_rilis BETWEEN 1888 AND 2100", name="ck_item_tahun_range"),
         sa.CheckConstraint("rating BETWEEN 0.0 AND 10.0", name="ck_item_rating_range"),
         sa.ForeignKeyConstraint(["kategori_id"], ["kategori.id"], ondelete="RESTRICT"),
@@ -44,3 +44,4 @@ def upgrade() -> None:
 def downgrade() -> None:
     op.drop_table("item")
     op.drop_table("kategori")
+

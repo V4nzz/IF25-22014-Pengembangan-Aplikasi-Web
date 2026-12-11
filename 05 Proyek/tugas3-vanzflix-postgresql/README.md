@@ -49,3 +49,4 @@ erDiagram
    npm run dev
    ```
 2. Frontend berjalan di `http://localhost:5173` dan mengambil data langsung dari `http://localhost:8000/items` menggunakan `fetch` (tanpa `localStorage`).
+

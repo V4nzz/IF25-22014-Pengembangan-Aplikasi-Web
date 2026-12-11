@@ -21,3 +21,4 @@ INSERT INTO item (judul, kategori_id, sutradara, tahun_rilis, rating) VALUES
   ('Budi Pekerti', (SELECT id FROM kategori WHERE nama = 'Drama'), 'Wregas Bhanuteja', 2023, 7.9),
   ('WALL-E', (SELECT id FROM kategori WHERE nama = 'Animasi'), 'Andrew Stanton', 2008, 8.4),
   ('Ratatouille', (SELECT id FROM kategori WHERE nama = 'Animasi'), 'Brad Bird', 2007, 8.1);
+
