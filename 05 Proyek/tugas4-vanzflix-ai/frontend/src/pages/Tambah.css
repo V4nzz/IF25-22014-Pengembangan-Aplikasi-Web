@@ -1,0 +1,168 @@
+.formulir {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    max-width: 580px;
+    margin: 1.5rem auto;
+    background: #141620;
+    border: 1px solid #232736;
+    border-radius: 16px;
+    padding: 2.5rem;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.formulir h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    margin: 0 0 1.25rem;
+    border-bottom: 1px solid #232736;
+    padding-bottom: 1rem;
+}
+
+.formulir label {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.formulir input, .formulir select, .formulir textarea {
+    padding: 0.75rem 1rem;
+    background: #0f1017;
+    border: 1px solid #282c3f;
+    border-radius: 8px;
+    color: #f1f5f9;
+    font: inherit;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.2s ease;
+    resize: vertical;
+}
+
+.formulir input:focus, .formulir select:focus, .formulir textarea:focus {
+    border-color: #E50914;
+    box-shadow: 0 0 0 3px rgba(229, 9, 20, 0.2);
+}
+
+.formulir select option {
+    background: #12131a;
+    color: #ffffff;
+}
+
+.formulir [role='alert'] {
+    margin: 0.25rem 0 0;
+    color: #f87171;
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.25);
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.ai-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 0.5rem;
+}
+
+.formulir button {
+    align-self: flex-start;
+    margin-top: 1.25rem;
+    padding: 0.75rem 1.75rem;
+    border: 0;
+    border-radius: 8px;
+    background: #E50914;
+    color: #ffffff;
+    font: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(229, 9, 20, 0.35);
+    transition: all 0.2s ease;
+}
+
+.formulir button:hover:not(:disabled) {
+    background: #c10710;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(229, 9, 20, 0.5);
+}
+
+.formulir button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.formulir .ai-bar button {
+    margin-top: 0;
+    padding: 0.6rem 1.15rem;
+    font-size: 0.875rem;
+}
+
+.formulir button.btn-ai {
+    background: #1d4ed8;
+    box-shadow: 0 4px 14px rgba(29, 78, 216, 0.35);
+}
+
+.formulir button.btn-ai:hover:not(:disabled) {
+    background: #1e40af;
+}
+
+.formulir button.btn-batal {
+    background: #334155;
+    box-shadow: none;
+}
+
+.formulir button.btn-batal:hover {
+    background: #475569;
+}
+
+.ai-status {
+    margin: 0.25rem 0;
+    color: #93c5fd;
+    font-size: 0.875rem;
+}
+
+.ai-hasil {
+    margin-top: 0.5rem;
+    padding: 1rem;
+    border-radius: 10px;
+    background: rgba(30, 58, 138, 0.16);
+    border: 1px solid rgba(96, 165, 250, 0.35);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.badge-ai {
+    align-self: flex-start;
+    background: rgba(59, 130, 246, 0.25);
+    color: #bfdbfe;
+    border: 1px solid rgba(96, 165, 250, 0.45);
+    border-radius: 999px;
+    padding: 0.2rem 0.65rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+.ai-alasan {
+    margin: 0;
+    color: #cbd5e1;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+    .formulir {
+        padding: 1.5rem;
+        margin: 1rem 0;
+    }
+    .formulir button {
+        align-self: stretch;
+    }
+}
